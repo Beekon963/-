@@ -1249,3 +1249,10 @@ body {
 .undo-bar span { flex:1; }
 .undo-bar button { min-height:40px; padding:0 14px; font-weight:900; color:var(--rank); }
 body:has(.rest-bar) .app { padding-bottom:calc(160px + var(--safe-bottom)); }
+
+/* ===== AIに相談 ===== */
+textarea.ai-preview { min-height:180px; max-height:36vh; font-size:12px; line-height:1.6; color:var(--sub); white-space:pre-wrap; }
+.ai-btns { display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:8px; margin-top:12px; }
+.ai-btns .btn { min-height:52px; }
+.ai-links { display:flex; gap:8px; margin-top:12px; }
+.ai-links .btn-sm { flex:1; justify-content:center; min-height:44px; text-decoration:none; color:var(--text); }

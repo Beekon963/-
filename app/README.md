@@ -64,6 +64,16 @@
 - 完了したタスクは、その日のうちは線を引いて残り、翌日のボードから消える（XP の記録は戦績に残る）
 - 減点はなし。「大切」は目標に近づくタスク用で、XP が多く、最低ラインにも数える
 
+## AIに相談（ChatGPT・Claude）
+
+ホームの「AI COACH ・ AIに相談」→ 相談したいこと（今日の作戦・週の振り返り・筋トレの相談・自由に相談）と入れる内容を選び、「コピー」して ChatGPT や Claude に貼り付ける。
+iPhone では「共有」から ChatGPT アプリなどに直接送れる。
+
+- 入れられる内容：人生の目標、今日・明日（クエスト・4マスのタスク・攻め率・挑戦回数・今週と今月の目標）、今週の戦績、筋トレ（今週の回数・直近3回の記録）、体重（週の平均）
+- 人脈（人の名前）は入れない。体重は選んだときだけ入れる（初期値はオフ）
+- 貼り付けた内容は、その AI サービスに送られる
+- 選んだ内容はこの端末に覚えておく
+
 ## 筋トレ
 
 ホームの「TRAINING 筋トレ」から使う。ジムで「今日の種目を見る → 重量と回数を記録 → 前回と比べる」をスマホで片手で。
@@ -165,6 +175,7 @@ npm run build      # ../life-rank/ にビルド（これをコミットすると
 - `src/lib/reminders.ts` … 通知用のカレンダー（.ics・Google カレンダーのリンク）
 - `src/lib/wallpaper.ts` / `src/store/wallpaper.ts` … ロック画面の壁紙を描く・Supabase Storage に置く
 - `src/lib/gym.ts` / `src/store/gym.ts` / `src/store/rest.ts` … 筋トレの予定・記録・判定、休憩タイマー
+- `src/lib/aiSummary.ts` … AI に貼り付ける記録のまとめ
 - `src/store/data.ts` … 端末内のデータ（IndexedDB）
 - `src/store/cloud.ts` … Supabase のログインと同期（端末で変更 → 送信 → 差分を取り込み）
 - `src/screens/` … 各画面
