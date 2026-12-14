@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { AiCopyCard } from '../components/AiCopy'
 import { ChallengeSheet } from '../components/ChallengeSheet'
 import { NextRoundPlanner, Operations } from '../components/Operations'
 import { QuestSheet, type QuestSheetState } from '../components/QuestSheet'
@@ -203,6 +204,8 @@ export function Home() {
           <span className="go">{g.todayReview ? 'EDIT' : 'GO ›'}</span>
         </button>
       </section>
+
+      <AiCopyCard g={g} />
 
       <SquadLineup g={g} />
 
